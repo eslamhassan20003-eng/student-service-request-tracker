@@ -15,3 +15,5 @@ Java
 1. Compile: `javac Main.java`
 2. Run: `java Main`
 ٣.
+## Status
+Prototype completed and verified.
