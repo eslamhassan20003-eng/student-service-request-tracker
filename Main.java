@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-public class Main {
+public class StudentServices {
     static class Request {
         int id;
         String studentName;
